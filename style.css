@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+}
+.tablero {
+      display: grid;
+      /* 6 columnas de igual tamaño */
+      grid-template-columns: repeat(5, 80px);
+      /* 5 filas de igual tamaño */
+      grid-template-rows: repeat(6, 80px);
+      gap: 4px; /* Espacio entre celdas */
+      background-color: #333;
+      padding: 8px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .celda {
+      background-color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      color: #333;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .celda:hover {
+      background-color: #dbeafe;
+    }
